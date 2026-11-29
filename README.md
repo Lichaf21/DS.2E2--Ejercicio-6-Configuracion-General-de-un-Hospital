@@ -1,0 +1,1 @@
+# DS.2E2--Ejercicio-6-Configuracion-General-de-un-Hospital
